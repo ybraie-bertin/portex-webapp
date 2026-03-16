@@ -1,0 +1,88 @@
+:root {
+  --vf-app-gray: #808080;
+  --vf-app-black: #000;
+  --vf-app-pink: #ff00ff;
+  --vf-app-white: #fff;
+  --vf-app-orange: #ffff00;
+  --vf-app-red: #ff0000;
+  --vf-app-green: #22aa00;
+}
+
+[data-theme="default"] .ant-message-notice-content,
+[data-theme="default"] {
+  background: white !important;
+}
+
+[data-theme="bertin"] .ant-message-notice-content,
+[data-theme="bertin"] .ant-dropdown-menu {
+  background: var(--black-darkdark-background-color) !important;
+}
+
+[data-theme="vf"] .ant-message-notice-content,
+[data-theme="vf"] .ant-dropdown-menu {
+  background: var(--black-darkdark-background-color) !important;
+}
+
+[data-theme="default"] .ant-notification-notice-wrapper {
+  background: white !important;
+}
+
+[data-theme="default"] .ant-notification-notice-close {
+  color: black !important;
+}
+
+[data-theme="bertin"] .ant-notification-notice-close {
+  color: white !important;
+}
+
+[data-theme="vf"] .ant-notification-notice-close {
+  color: white !important;
+}
+
+[data-theme="vf"] .ant-notification-notice-wrapper {
+  background: var(--black-darkdark-background-color) !important;
+}
+
+[data-theme="bertin"] .ant-notification-notice-wrapper {
+  background: var(--black-darkdark-background-color) !important;
+}
+
+label,
+p {
+  &.ForceInline {
+    white-space: nowrap;
+  }
+}
+
+th.AppTableCell {
+  white-space: nowrap;
+}
+
+.NoAppear {
+  animation: inherit !important;
+  opacity: 1 !important;
+  transform: translate(0) !important;
+}
+
+table {
+  .AppTableHead,
+  .AppTableBody {
+    z-index: inherit !important;
+    z-index: 1000 !important;
+  }
+}
+
+table.NoAppear {
+  .AppTableHead,
+  .AppTableBody {
+    animation: inherit !important;
+    opacity: 1 !important;
+    transform: translate(0) !important;
+  }
+}
+
+.AppSelect__display {
+  &:not(.Multiple) {
+    margin-right: 18px !important;
+  }
+}

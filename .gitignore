@@ -1,0 +1,11 @@
+# General
+.env
+
+# Middleware
+node_modules/
+server/tmp/*
+packages/*
+build
+
+# Client
+client/node_modules/

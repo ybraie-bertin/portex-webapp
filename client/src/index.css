@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto", "Oxygen", "Ubuntu",
+    "Cantarell", "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+[data-theme="vf"] body {
+  background-color: var(--green-background-color);
+}
+
+[data-theme="bertin"] body {
+  background-color: var(--black-background-color);
+}
+
+[data-theme="default"] body {
+  background-color: var(--white-background-color);
+}
+
+[data-theme="bertin"] span.ant-upload-list-item-name {
+  color: white;
+}
+
+[data-theme="vf"] span.ant-upload-list-item-name {
+  color: white;
+}
+
+div.ant-upload-icon > span {
+  color: var(--global-app-color-blue) !important;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+.AnimatedLoopRight {
+  display: inline-block;
+  animation: animatedLoopRight 3s infinite linear;
+}
+
+.AnimatedLoopDown {
+  display: inline-block;
+  animation: animatedLoopDown 3s infinite linear;
+}
+
+@keyframes animatedLoopRight {
+  0% {
+    transform: translateX(-5px);
+  }
+  25% {
+    transform: translateX(5px);
+  }
+  50% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+  100% {
+    transform: translateX(-5px);
+  }
+}
+
+@keyframes animatedLoopDown {
+  0% {
+    transform: translateY(-5px);
+  }
+  25% {
+    transform: translateY(5px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+  75% {
+    transform: translateY(5px);
+  }
+  100% {
+    transform: translateY(-5px);
+  }
+}
+
+.ant-notification {
+  z-index: 9999999;
+}
+
+input[type="number"] {
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
